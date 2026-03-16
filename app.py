@@ -2,14 +2,18 @@ import streamlit as st
 from google import genai
 import os
 from dotenv import load_dotenv
+
 load_dotenv()
+
+
 GOOGLE_API_KEY = os.getenv("GEMINI_API_KEY")
 
-# PASTE YOUR NEW API KEY HERE
-GOOGLE_API_KEY = "type the new key here"
-
-# Initialize the new GenAI Client
-client = genai.Client(api_key=GOOGLE_API_KEY)
+# 3. Initialize the Client
+if GOOGLE_API_KEY:
+    client = genai.Client(api_key=GOOGLE_API_KEY)
+else:
+    st.error("API Key not found! Please check your .env file.")
+    st.stop()
 
 st.set_page_config(page_title="FitBuddy AI", page_icon="💪")
 st.header("💪 FitBuddy: Gemini AI Fitness Trainer")
