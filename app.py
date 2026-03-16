@@ -16,7 +16,7 @@ else:
     st.stop()
 
 st.set_page_config(page_title="FitBuddy AI", page_icon="💪")
-st.header("💪 FitBuddy: Gemini AI Fitness Trainer")
+st.header("💪 FitBuddy: AI Fitness Trainer")
 
 with st.sidebar:
     st.title("User Details")
