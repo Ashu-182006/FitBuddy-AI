@@ -14,3 +14,15 @@ FitBuddy is a specialized Generative AI application developed for the **Smart In
 1. Clone the repository:
    ```bash
    git clone [https://github.com/Ashu-182006/FitBuddy-AI.git](https://github.com/Ashu-182006/FitBuddy-AI.git)
+   
+**Install Dependencies**
+pip install -r requirements.txt
+
+**API Configuration**
+
+Create a .env file or replace the API Key directly in app.py.
+Get your key from Google AI Studio.
+
+**Launch the App**
+
+streamlit run app.py
