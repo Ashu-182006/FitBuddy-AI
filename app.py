@@ -1,5 +1,9 @@
 import streamlit as st
 from google import genai
+import os
+from dotenv import load_dotenv
+load_dotenv()
+GOOGLE_API_KEY = os.getenv("GEMINI_API_KEY")
 
 # PASTE YOUR NEW API KEY HERE
 GOOGLE_API_KEY = "type the new key here"
